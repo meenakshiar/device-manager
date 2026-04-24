@@ -29,7 +29,7 @@ docker compose up --build
 
 # App is live at:
 #   Frontend → http://localhost:3000
-#   Backend  → http://localhost:4001
+#   Backend  → http://localhost:4000
 ```
 
 Default credentials: **admin / password123**
@@ -54,7 +54,7 @@ docker compose down -v
 cd backend
 npm install
 node server.js
-# Runs on http://localhost:4000
+# Runs on http://localhost:4001
 ```
 
 ### Frontend
